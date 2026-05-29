@@ -14,8 +14,13 @@ function elimUser(nombre) {
     return usuarios
 }
 
+function limpiarUsuarios() {
+    usuarios = []
+}
+
 module.exports = {
     agrUser,
     busUser,
-    elimUser
+    elimUser,
+    limpiarUsuarios
 }
